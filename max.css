@@ -1,0 +1,158 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    background-image: url(https://scontent.fcai21-2.fna.fbcdn.net/v/t39.30808-6/453991495_893427316138958_3359466320030701229_n.png?stp=dst-jpg_tt6&_nc_cat=109&ccb=1-7&_nc_sid=b895b5&_nc_ohc=TFvvqC-bEAAQ7kNvwFKY_kb&_nc_oc=AdqsTOA3DW8NTisct7uNkfYrtYfyymnlqd2o2w4DHAQmd6bDVb6bvZTRz7UiWhigyxA&_nc_zt=23&_nc_ht=scontent.fcai21-2.fna&_nc_gid=D05au3E3OlN9ioab0hxa-g&_nc_ss=7a3a8&oh=00_Af0_BIdNSb87GK07GQ_axKY_mDk43cX8fCr4ss6irAxksA&oe=69D5F287);
+    background-size:cover;
+    background-repeat: no-repeat;
+    background-position: top;
+    background-position: 10px;
+    background-color: aqua;
+    color: navy;
+    background-position: center;
+}
+
+
+header {
+    background: #222;
+    color: white;
+    padding: 30px;
+}
+h1
+{
+    color: aqua;
+    font-size: x-large;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+
+ul {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 0;
+    
+}
+
+li {
+    list-style: none;
+    background: white;
+    padding: 10px 20px;
+    border-radius: 20px;
+    transition: 0.3s;
+
+}
+
+li:hover {
+    background: black;
+    color: white;
+    transform: scale(1.1);
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 20px;
+}
+
+
+.car-card {
+    background: white;
+    margin: 15px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    width: 280px;
+    overflow: hidden;
+    transition: 0.4s;
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeIn 0.8s forwards;
+}
+
+
+.car-card:hover {
+    transform: translateY(-10px) scale(1.03);
+}
+
+
+.car-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    transition: 0.5s;
+}
+
+
+.car-card:hover img {
+    transform: scale(1.1) rotate(1deg);
+}
+
+/* 🔥 النص */
+.car-card h3 {
+    padding: 10px;
+}
+
+/* 🔥 الفوتر */
+footer {
+    background: #222;
+    color: white;
+    padding: 20px;
+    margin-top: 50px;
+}
+
+/* ✨ أنيميشن ظهور */
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+.login-box {
+    background: white;
+    width: 300px;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.login-box input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
+
+.login-box button {
+    padding: 10px 20px;
+    background: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+    background: red;
+    padding: 10px 20px;
+    border-radius: 10px;
+    display: inline-block;
+    margin: 50px;
+    transition: 0.3s;
+    font-size: x-large;
+    background-size: cover;
+    display: flex;
+    float: left;
+}
+
+a:hover {
+    background: black;
+    color: white;
+}
+
